@@ -8,9 +8,11 @@ Jelajah is a hotel booking website prototype built to help users explore hotel a
 
 Jelajah is a travel-focused web application where users can discover hotels, check room availability based on their travel details, and explore hotel information before proceeding to the booking prototype.
 
+
 ### PREVIEW
 
-![Jelajah Preview](jelajah-preview.png)
+![Jelajah Preview](./jelajah-preview.png)
+
 
 ### DESTINATIONS
 
