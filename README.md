@@ -11,7 +11,7 @@ Jelajah is a travel-focused web application where users can discover hotels, che
 
 ### PREVIEW
 
-![Jelajah Preview](./jelajah-preview.png)
+![Jelajah Preview](https://raw.githubusercontent.com/clyszakyz/project-travel/main/jelajah-preview.png)
 
 
 ### DESTINATIONS
