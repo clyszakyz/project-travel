@@ -1,16 +1,69 @@
-# React + Vite
+# JELAJAH
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Explore More, Travel Better.**
 
-Currently, two official plugins are available:
+Jelajah is a hotel booking website prototype built to help users explore hotel accommodations across popular destinations in Indonesia.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### ABOUT THE PROJECT
 
-## React Compiler
+Jelajah is a travel-focused web application where users can discover hotels, check room availability based on their travel details, and explore hotel information before proceeding to the booking prototype.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### DESTINATIONS
 
-## Expanding the ESLint configuration
+- Bandung
+- Jakarta
+- Yogyakarta
+- Bali
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### FEATURES
+
+- **Hotel Search** — Find hotels based on selected destinations.
+- **Check-in & Check-out** — Select travel dates to check hotel availability.
+- **Guest & Room Selection** — Adjust the number of guests and rooms.
+- **Hotel Availability** — View available hotels based on search criteria.
+- **Hotel Details** — Explore hotel information before booking.
+- **Booking Prototype** — Try the hotel booking flow (prototype only).
+
+### TECH STACK
+
+- React
+- JavaScript
+- Vite
+- CSS
+- React Router
+
+### PROJECT STATUS
+
+<badge color="success">Prototype</badge>
+
+Jelajah is currently a front-end prototype. Hotel search and availability are demonstrated through the application's implemented logic. Booking is not connected to a real payment or reservation service.
+
+### GETTING STARTED
+
+Clone this repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd project-travel
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+*Discover destinations. Explore stays. Start your journey with Jelajah.*
